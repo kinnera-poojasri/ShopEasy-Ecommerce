@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ShopEasy - Online Store</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>🛍️ ShopEasy</h1>
+    <p>Your Favourite Online Shopping Store</p>
+    <button onclick="toggleCart()">
+        🛒 Cart (<span id="cart-count">0</span>)
+    </button>
+</header>
+
+<section class="hero">
+    <h2>Welcome to ShopEasy!</h2>
+    <p>Discover amazing products at affordable prices.</p>
+</section>
+
+<main>
+    <h2>Our Products</h2>
+    <div id="products" class="products"></div>
+
+    <section id="cart-section">
+        <h2>Shopping Cart</h2>
+        <div id="cart-items"></div>
+        <h3 id="total">Total: ₹0</h3>
+        <button onclick="checkout()">Proceed to Checkout</button>
+    </section>
+</main>
+
+<dialog id="checkout-modal">
+    <h2>Order Summary</h2>
+    <div id="order-summary"></div>
+    <h3 id="final-total"></h3>
+    <p>This is a demo checkout. No payment is required.</p>
+    <button onclick="closeCheckout()">Close</button>
+</dialog>
+
+<footer>
+    <p>© 2026 ShopEasy | Project 05</p>
+</footer>
+
+<script src="app.js"></script>
+</body>
+</html>
